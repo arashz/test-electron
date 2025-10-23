@@ -4,7 +4,8 @@
   "description": "Simple cross-arch Electron hello world app.",
   "main": "src/main.js",
   "scripts": {
-    "start": "electron ."
+    "start": "electron .",
+    "package": "electron-packager . \"Hello World\" --platform=darwin --arch=universal --out=dist --overwrite"
   },
   "repository": {
     "type": "git",
@@ -18,6 +19,7 @@
   },
   "homepage": "https://github.com/arashz/test-electron#readme",
   "devDependencies": {
-    "electron": "^32.2.7"
+    "electron": "^32.2.7",
+    "electron-packager": "^17.1.2"
   }
 }
