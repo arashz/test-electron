@@ -4,8 +4,12 @@
   "description": "Simple cross-arch Electron hello world app.",
   "main": "src/main.js",
   "scripts": {
-    "start": "electron .",
-    "package": "electron-packager . \"Hello World\" --platform=darwin --arch=universal --out=dist --overwrite"
+    "start": "npm run build && cross-env NODE_ENV=production electron .",
+    "package": "npm run build && electron-packager . \"Hello World\" --platform=darwin --arch=universal --out=dist --overwrite",
+    "dev": "concurrently \"npm:dev:renderer\" \"npm:dev:electron\"",
+    "dev:renderer": "vite",
+    "dev:electron": "wait-on tcp:5173 && cross-env NODE_ENV=development electron .",
+    "build": "vite build"
   },
   "repository": {
     "type": "git",
@@ -19,7 +23,19 @@
   },
   "homepage": "https://github.com/arashz/test-electron#readme",
   "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.4",
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.1.0",
     "electron": "^32.2.7",
-    "electron-packager": "^17.1.2"
+    "electron-packager": "^17.1.2",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.14",
+    "vite": "^7.1.12",
+    "wait-on": "^9.0.1"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
   }
 }

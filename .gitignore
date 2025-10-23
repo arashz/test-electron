@@ -13,6 +13,7 @@ yarn-error.log*
 out/
 dist/
 release/
+renderer-dist/
 
 # Editor configs
 *.swp
@@ -23,3 +24,6 @@ release/
 # Electron caches
 *.asar
 app-*/
+
+# Artifacts
+Hello-World-mac.zip
