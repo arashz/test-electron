@@ -1,0 +1,23 @@
+{
+  "name": "test-electron",
+  "version": "1.0.0",
+  "description": "Simple cross-arch Electron hello world app.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arashz/test-electron.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/arashz/test-electron/issues"
+  },
+  "homepage": "https://github.com/arashz/test-electron#readme",
+  "devDependencies": {
+    "electron": "^32.2.7"
+  }
+}

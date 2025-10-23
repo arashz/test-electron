@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS noise
+.DS_Store
+
+# Build output
+out/
+dist/
+release/
+
+# Editor configs
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Electron caches
+*.asar
+app-*/
